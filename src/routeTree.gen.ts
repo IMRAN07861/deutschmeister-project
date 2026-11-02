@@ -10,33 +10,219 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AlphabetRouteImport } from './routes/alphabet'
+import { Route as GamesRouteImport } from './routes/games'
+import { Route as GoetheRouteImport } from './routes/goethe'
+import { Route as GrammarRouteImport } from './routes/grammar'
+import { Route as ListeningRouteImport } from './routes/listening'
+import { Route as NumbersRouteImport } from './routes/numbers'
+import { Route as OsdRouteImport } from './routes/osd'
+import { Route as ProgressRouteImport } from './routes/progress'
+import { Route as ReadingRouteImport } from './routes/reading'
+import { Route as SettingsRouteImport } from './routes/settings'
+import { Route as SpeakingRouteImport } from './routes/speaking'
+import { Route as TutorRouteImport } from './routes/tutor'
+import { Route as VocabularyRouteImport } from './routes/vocabulary'
+import { Route as WritingRouteImport } from './routes/writing'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AlphabetRoute = AlphabetRouteImport.update({
+  id: '/alphabet',
+  path: '/alphabet',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GamesRoute = GamesRouteImport.update({
+  id: '/games',
+  path: '/games',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GoetheRoute = GoetheRouteImport.update({
+  id: '/goethe',
+  path: '/goethe',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const GrammarRoute = GrammarRouteImport.update({
+  id: '/grammar',
+  path: '/grammar',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ListeningRoute = ListeningRouteImport.update({
+  id: '/listening',
+  path: '/listening',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const NumbersRoute = NumbersRouteImport.update({
+  id: '/numbers',
+  path: '/numbers',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const OsdRoute = OsdRouteImport.update({
+  id: '/osd',
+  path: '/osd',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProgressRoute = ProgressRouteImport.update({
+  id: '/progress',
+  path: '/progress',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ReadingRoute = ReadingRouteImport.update({
+  id: '/reading',
+  path: '/reading',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SettingsRoute = SettingsRouteImport.update({
+  id: '/settings',
+  path: '/settings',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SpeakingRoute = SpeakingRouteImport.update({
+  id: '/speaking',
+  path: '/speaking',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TutorRoute = TutorRouteImport.update({
+  id: '/tutor',
+  path: '/tutor',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const VocabularyRoute = VocabularyRouteImport.update({
+  id: '/vocabulary',
+  path: '/vocabulary',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const WritingRoute = WritingRouteImport.update({
+  id: '/writing',
+  path: '/writing',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/alphabet': typeof AlphabetRoute
+  '/games': typeof GamesRoute
+  '/goethe': typeof GoetheRoute
+  '/grammar': typeof GrammarRoute
+  '/listening': typeof ListeningRoute
+  '/numbers': typeof NumbersRoute
+  '/osd': typeof OsdRoute
+  '/progress': typeof ProgressRoute
+  '/reading': typeof ReadingRoute
+  '/settings': typeof SettingsRoute
+  '/speaking': typeof SpeakingRoute
+  '/tutor': typeof TutorRoute
+  '/vocabulary': typeof VocabularyRoute
+  '/writing': typeof WritingRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/alphabet': typeof AlphabetRoute
+  '/games': typeof GamesRoute
+  '/goethe': typeof GoetheRoute
+  '/grammar': typeof GrammarRoute
+  '/listening': typeof ListeningRoute
+  '/numbers': typeof NumbersRoute
+  '/osd': typeof OsdRoute
+  '/progress': typeof ProgressRoute
+  '/reading': typeof ReadingRoute
+  '/settings': typeof SettingsRoute
+  '/speaking': typeof SpeakingRoute
+  '/tutor': typeof TutorRoute
+  '/vocabulary': typeof VocabularyRoute
+  '/writing': typeof WritingRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/alphabet': typeof AlphabetRoute
+  '/games': typeof GamesRoute
+  '/goethe': typeof GoetheRoute
+  '/grammar': typeof GrammarRoute
+  '/listening': typeof ListeningRoute
+  '/numbers': typeof NumbersRoute
+  '/osd': typeof OsdRoute
+  '/progress': typeof ProgressRoute
+  '/reading': typeof ReadingRoute
+  '/settings': typeof SettingsRoute
+  '/speaking': typeof SpeakingRoute
+  '/tutor': typeof TutorRoute
+  '/vocabulary': typeof VocabularyRoute
+  '/writing': typeof WritingRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/alphabet'
+    | '/games'
+    | '/goethe'
+    | '/grammar'
+    | '/listening'
+    | '/numbers'
+    | '/osd'
+    | '/progress'
+    | '/reading'
+    | '/settings'
+    | '/speaking'
+    | '/tutor'
+    | '/vocabulary'
+    | '/writing'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/alphabet'
+    | '/games'
+    | '/goethe'
+    | '/grammar'
+    | '/listening'
+    | '/numbers'
+    | '/osd'
+    | '/progress'
+    | '/reading'
+    | '/settings'
+    | '/speaking'
+    | '/tutor'
+    | '/vocabulary'
+    | '/writing'
+  id:
+    | '__root__'
+    | '/'
+    | '/alphabet'
+    | '/games'
+    | '/goethe'
+    | '/grammar'
+    | '/listening'
+    | '/numbers'
+    | '/osd'
+    | '/progress'
+    | '/reading'
+    | '/settings'
+    | '/speaking'
+    | '/tutor'
+    | '/vocabulary'
+    | '/writing'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AlphabetRoute: typeof AlphabetRoute
+  GamesRoute: typeof GamesRoute
+  GoetheRoute: typeof GoetheRoute
+  GrammarRoute: typeof GrammarRoute
+  ListeningRoute: typeof ListeningRoute
+  NumbersRoute: typeof NumbersRoute
+  OsdRoute: typeof OsdRoute
+  ProgressRoute: typeof ProgressRoute
+  ReadingRoute: typeof ReadingRoute
+  SettingsRoute: typeof SettingsRoute
+  SpeakingRoute: typeof SpeakingRoute
+  TutorRoute: typeof TutorRoute
+  VocabularyRoute: typeof VocabularyRoute
+  WritingRoute: typeof WritingRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +234,123 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/alphabet': {
+      id: '/alphabet'
+      path: '/alphabet'
+      fullPath: '/alphabet'
+      preLoaderRoute: typeof AlphabetRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/games': {
+      id: '/games'
+      path: '/games'
+      fullPath: '/games'
+      preLoaderRoute: typeof GamesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/goethe': {
+      id: '/goethe'
+      path: '/goethe'
+      fullPath: '/goethe'
+      preLoaderRoute: typeof GoetheRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/grammar': {
+      id: '/grammar'
+      path: '/grammar'
+      fullPath: '/grammar'
+      preLoaderRoute: typeof GrammarRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/listening': {
+      id: '/listening'
+      path: '/listening'
+      fullPath: '/listening'
+      preLoaderRoute: typeof ListeningRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/numbers': {
+      id: '/numbers'
+      path: '/numbers'
+      fullPath: '/numbers'
+      preLoaderRoute: typeof NumbersRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/osd': {
+      id: '/osd'
+      path: '/osd'
+      fullPath: '/osd'
+      preLoaderRoute: typeof OsdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/progress': {
+      id: '/progress'
+      path: '/progress'
+      fullPath: '/progress'
+      preLoaderRoute: typeof ProgressRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/reading': {
+      id: '/reading'
+      path: '/reading'
+      fullPath: '/reading'
+      preLoaderRoute: typeof ReadingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/settings': {
+      id: '/settings'
+      path: '/settings'
+      fullPath: '/settings'
+      preLoaderRoute: typeof SettingsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/speaking': {
+      id: '/speaking'
+      path: '/speaking'
+      fullPath: '/speaking'
+      preLoaderRoute: typeof SpeakingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tutor': {
+      id: '/tutor'
+      path: '/tutor'
+      fullPath: '/tutor'
+      preLoaderRoute: typeof TutorRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/vocabulary': {
+      id: '/vocabulary'
+      path: '/vocabulary'
+      fullPath: '/vocabulary'
+      preLoaderRoute: typeof VocabularyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/writing': {
+      id: '/writing'
+      path: '/writing'
+      fullPath: '/writing'
+      preLoaderRoute: typeof WritingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AlphabetRoute: AlphabetRoute,
+  GamesRoute: GamesRoute,
+  GoetheRoute: GoetheRoute,
+  GrammarRoute: GrammarRoute,
+  ListeningRoute: ListeningRoute,
+  NumbersRoute: NumbersRoute,
+  OsdRoute: OsdRoute,
+  ProgressRoute: ProgressRoute,
+  ReadingRoute: ReadingRoute,
+  SettingsRoute: SettingsRoute,
+  SpeakingRoute: SpeakingRoute,
+  TutorRoute: TutorRoute,
+  VocabularyRoute: VocabularyRoute,
+  WritingRoute: WritingRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
