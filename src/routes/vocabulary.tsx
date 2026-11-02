@@ -18,7 +18,7 @@ function Page() {
   const [i, setI] = useState(0);
   const [flip, setFlip] = useState(false);
   const [topic, setTopic] = useState("Alle");
-  const w = words[i % words.length];
+  const w = words[i % words.length]!;
   const learned = words.filter((x) => isDone("vocabulary", x.de)).length;
   const topics = ["Alle", ...new Set(words.map((x) => x.topic))];
   const next = () => { setFlip(false); setI((v) => (v + 1) % words.length); };

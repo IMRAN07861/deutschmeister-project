@@ -16,7 +16,7 @@ function Page() {
   const { state, isDone } = useProgress();
   const lessons = GRAMMAR[state.level];
   const [id, setId] = useState<string | null>(null);
-  const g = lessons.find((l) => l.id === id) ?? lessons[0];
+  const g = lessons.find((l) => l.id === id) ?? lessons[0]!;
   return (
     <>
       <PageHeader title="Grammar Academy" de="Grammatik" desc="Pick a topic, study the rule, then test yourself." module="/grammar" />

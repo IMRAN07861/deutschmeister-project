@@ -3,10 +3,10 @@ const TENS: Record<number, string> = { 2: "zwanzig", 3: "dreißig", 4: "vierzig"
 
 /** German number word for 0–99. */
 export function numberToGerman(n: number): string {
-  if (n <= 20) return NUM[n];
+  if (n <= 20) return NUM[n]!;
   const t = Math.floor(n / 10), u = n % 10;
   if (n >= 100) return n === 100 ? "hundert" : String(n);
-  if (u === 0) return TENS[t];
+  if (u === 0) return TENS[t]!;
   return `${u === 1 ? "ein" : NUM[u]}und${TENS[t]}`;
 }
 

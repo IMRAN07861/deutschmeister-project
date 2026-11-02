@@ -1,13 +1,13 @@
 import type { Level } from "./store";
 
-export type Word = { de: string; en: string; article?: "der" | "die" | "das"; example: string; topic: string };
-export type Quiz = { id: string; q: string; options: string[]; answer: number; explain?: string };
+export type Word = { de: string; en: string; article?: "der" | "die" | "das" | undefined; example: string; topic: string };
+export type Quiz = { id: string; q: string; options: string[]; answer: number; explain?: string | undefined };
 export type Grammar = { id: string; title: string; summary: string; table?: string[][]; quiz: Quiz[] };
 export type Reading = { id: string; title: string; text: string; quiz: Quiz[] };
 
 export const ALPHABET: { l: string; say: string; ex: string }[] = [
   ["A","ah","Apfel"],["B","beh","Buch"],["C","tseh","Computer"],["D","deh","Dach"],["E","eh","Esel"],["F","eff","Fisch"],["G","geh","Garten"],["H","hah","Haus"],["I","ih","Igel"],["J","jott","Jacke"],["K","kah","Katze"],["L","ell","Lampe"],["M","emm","Maus"],["N","enn","Nase"],["O","oh","Ohr"],["P","peh","Papier"],["Q","kuh","Qualle"],["R","err","Rose"],["S","ess","Sonne"],["T","teh","Tisch"],["U","uh","Uhr"],["V","fau","Vogel"],["W","weh","Wasser"],["X","iks","Xylofon"],["Y","üpsilon","Yoga"],["Z","tsett","Zug"],["Ä","äh","Äpfel"],["Ö","öh","Öl"],["Ü","üh","Übung"],["ß","eszett","Straße"],
-].map(([l, say, ex]) => ({ l, say, ex }));
+].map(([l, say, ex]) => ({ l: l!, say: say!, ex: ex! }));
 
 export const SOUNDS = [
   { s: "ch", ex: "ich, Buch", tip: "Soft after i/e, throaty after a/o/u" },

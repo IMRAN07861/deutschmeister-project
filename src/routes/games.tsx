@@ -19,7 +19,7 @@ function ArticleGame() {
   const [i, setI] = useState(0);
   const [score, setScore] = useState(0);
   const [fb, setFb] = useState<string | null>(null);
-  const w = nouns[i % nouns.length];
+  const w = nouns[i % nouns.length]!;
   const pick = (a: string) => {
     const ok = a === w.article;
     setFb(ok ? "Richtig!" : `Falsch – ${w.article} ${w.de}`);
@@ -40,7 +40,7 @@ function Scramble() {
   const { state, addXp } = useProgress();
   const words = VOCAB[state.level];
   const [i, setI] = useState(0);
-  const target = words[i % words.length].de;
+  const target = words[i % words.length]!.de;
   const [letters, setLetters] = useState<string[]>([]);
   const [picked, setPicked] = useState<number[]>([]);
   useEffect(() => { setLetters(shuffle(target.split(""))); setPicked([]); }, [target]);
@@ -50,7 +50,7 @@ function Scramble() {
   return (
     <Card>
       <h2 className="font-semibold">Buchstabensalat</h2>
-      <p className="text-sm text-muted-foreground">Hinweis: {words[i % words.length].en}</p>
+      <p className="text-sm text-muted-foreground">Hinweis: {words[i % words.length]!.en}</p>
       <p className={cn("my-5 min-h-10 text-center font-display text-3xl font-bold tracking-widest", solved && "text-success")}>{guess || "…"}</p>
       <div className="flex flex-wrap justify-center gap-2">
         {letters.map((l, idx) => (

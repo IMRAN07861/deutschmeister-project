@@ -48,11 +48,11 @@ function Clock() {
 
 function Dashboard() {
   const { state, doChallenge, update } = useProgress();
-  const word = useMemo(() => VOCAB[state.level][dayIndex() % VOCAB[state.level].length], [state.level]);
-  const sentence = SENTENCES[state.level][dayIndex() % SENTENCES[state.level].length];
+  const word = useMemo(() => VOCAB[state.level][dayIndex() % VOCAB[state.level].length]!, [state.level]);
+  const sentence = SENTENCES[state.level][dayIndex() % SENTENCES[state.level].length]!;
   const done = state.challengesDone[today()] || [];
   const levelXp = state.xp % 500;
-  const last = NAV.find((n) => n.to === state.lastModule) ?? NAV[3];
+  const last = NAV.find((n) => n.to === state.lastModule) ?? NAV[3]!;
   const modules = NAV.filter((n) => n.to !== "/" && n.group !== "account");
   const count = (to: string) => (state.completed[`${state.level}:${to.slice(1)}`] || []).length;
 
