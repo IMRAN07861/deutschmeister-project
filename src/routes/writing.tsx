@@ -13,7 +13,7 @@ export const Route = createFileRoute("/writing")({
 
 function Page() {
   const { state, complete } = useProgress();
-  const task = WRITING[state.level][0];
+  const task = WRITING[state.level][0]!;
   const key = `dm:draft:${state.level}`;
   const [text, setText] = useState("");
   useEffect(() => { setText(localStorage.getItem(key) || ""); }, [key]);
